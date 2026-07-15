@@ -1,7 +1,13 @@
 /**
  * Shared botanical shape primitives for the herb illustrations.
  * All drawings live in a 200×200 viewBox; plants grow upward from y≈185.
+ *
+ * Style: Renaissance herbarium folio — every shape carries a fine sepia
+ * ink outline and midrib veining, as in old botanical plates.
  */
+
+/** Sepia ink used for all outlines and veining. */
+export const INK = "#5b4632";
 
 interface LeafProps {
   x: number;
@@ -10,26 +16,42 @@ interface LeafProps {
   width: number;
   angle: number;
   fill: string;
-  /** 0..1 — how jagged the leaf edge looks (0 = smooth). */
+  /** Kept for callers; veins are always drawn in ink. */
   vein?: string;
 }
 
 /** A pointed leaf drawn with quadratic curves, rotated about its base. */
-export function Leaf({ x, y, len, width, angle, fill, vein }: LeafProps) {
+export function Leaf({ x, y, len, width, angle, fill }: LeafProps) {
+  const showSideVeins = len > 26 && width > 8;
   return (
     <g transform={`translate(${x} ${y}) rotate(${angle})`}>
       <path
         d={`M0 0 Q ${width} ${-len * 0.4} 0 ${-len} Q ${-width} ${-len * 0.4} 0 0 Z`}
         fill={fill}
+        stroke={INK}
+        strokeWidth={Math.min(0.9, width * 0.16 + 0.3)}
+        strokeOpacity={0.75}
       />
-      {vein && (
-        <path
-          d={`M0 ${-len * 0.08} L0 ${-len * 0.9}`}
-          stroke={vein}
-          strokeWidth={1}
-          opacity={0.5}
-          fill="none"
-        />
+      {/* two-tone cel shade on the leaf's left half */}
+      <path
+        d={`M0 0 Q ${-width} ${-len * 0.4} 0 ${-len} Z`}
+        fill={INK}
+        opacity={0.12}
+      />
+      <path
+        d={`M0 ${-len * 0.06} L0 ${-len * 0.9}`}
+        stroke={INK}
+        strokeWidth={0.7}
+        opacity={0.6}
+        fill="none"
+      />
+      {showSideVeins && (
+        <g stroke={INK} strokeWidth={0.5} opacity={0.45} fill="none">
+          <path d={`M0 ${-len * 0.3} Q ${width * 0.35} ${-len * 0.38} ${width * 0.52} ${-len * 0.5}`} />
+          <path d={`M0 ${-len * 0.3} Q ${-width * 0.35} ${-len * 0.38} ${-width * 0.52} ${-len * 0.5}`} />
+          <path d={`M0 ${-len * 0.55} Q ${width * 0.28} ${-len * 0.62} ${width * 0.4} ${-len * 0.72}`} />
+          <path d={`M0 ${-len * 0.55} Q ${-width * 0.28} ${-len * 0.62} ${-width * 0.4} ${-len * 0.72}`} />
+        </g>
       )}
     </g>
   );
@@ -40,7 +62,7 @@ interface ToothLeafProps extends LeafProps {
 }
 
 /** A toothed / jagged leaf (nettle, dandelion, betony). */
-export function ToothLeaf({ x, y, len, width, angle, fill, vein, teeth = 5 }: ToothLeafProps) {
+export function ToothLeaf({ x, y, len, width, angle, fill, teeth = 5 }: ToothLeafProps) {
   const pts: string[] = [`M0 0`];
   for (let i = 1; i <= teeth; i++) {
     const t = i / teeth;
@@ -62,15 +84,34 @@ export function ToothLeaf({ x, y, len, width, angle, fill, vein, teeth = 5 }: To
   pts.push("Z");
   return (
     <g transform={`translate(${x} ${y}) rotate(${angle})`}>
-      <path d={pts.join(" ")} fill={fill} />
-      {vein && (
-        <path
-          d={`M0 ${-len * 0.06} L0 ${-len * 0.92}`}
-          stroke={vein}
-          strokeWidth={1}
-          opacity={0.5}
-          fill="none"
-        />
+      <path
+        d={pts.join(" ")}
+        fill={fill}
+        stroke={INK}
+        strokeWidth={Math.min(0.85, width * 0.14 + 0.3)}
+        strokeOpacity={0.75}
+        strokeLinejoin="round"
+      />
+      {/* two-tone cel shade on the left half */}
+      <path
+        d={`M0 0 Q ${-width * 0.8} ${-len * 0.4} 0 ${-len} Z`}
+        fill={INK}
+        opacity={0.11}
+      />
+      <path
+        d={`M0 ${-len * 0.06} L0 ${-len * 0.92}`}
+        stroke={INK}
+        strokeWidth={0.7}
+        opacity={0.6}
+        fill="none"
+      />
+      {len > 28 && (
+        <g stroke={INK} strokeWidth={0.5} opacity={0.42} fill="none">
+          <path d={`M0 ${-len * 0.32} L ${width * 0.4} ${-len * 0.44}`} />
+          <path d={`M0 ${-len * 0.32} L ${-width * 0.4} ${-len * 0.44}`} />
+          <path d={`M0 ${-len * 0.58} L ${width * 0.32} ${-len * 0.68}`} />
+          <path d={`M0 ${-len * 0.58} L ${-width * 0.32} ${-len * 0.68}`} />
+        </g>
       )}
     </g>
   );
@@ -99,15 +140,18 @@ export function Frond({ x, y, len, angle, stroke, pairs = 5, wisp = 9 }: FrondPr
     );
   }
   return (
-    <g
-      transform={`translate(${x} ${y}) rotate(${angle})`}
-      stroke={stroke}
-      strokeWidth={1.6}
-      strokeLinecap="round"
-      fill="none"
-    >
-      <path d={`M0 0 L0 ${-len}`} />
-      {lines}
+    <g transform={`translate(${x} ${y}) rotate(${angle})`}>
+      <g stroke={stroke} strokeWidth={1.5} strokeLinecap="round" fill="none">
+        <path d={`M0 0 L0 ${-len}`} />
+        {lines}
+      </g>
+      <path
+        d={`M0 0 L0 ${-len}`}
+        stroke={INK}
+        strokeWidth={0.5}
+        strokeOpacity={0.5}
+        fill="none"
+      />
     </g>
   );
 }
@@ -121,16 +165,14 @@ interface StemProps {
   width?: number;
 }
 
-/** A gently curved stem rising from (x, y). */
+/** A gently curved stem rising from (x, y), with an ink shadow line. */
 export function Stem({ x, y, len, curve = 0, stroke, width = 3 }: StemProps) {
+  const d = `M${x} ${y} Q ${x + curve} ${y - len * 0.55} ${x + curve * 0.6} ${y - len}`;
   return (
-    <path
-      d={`M${x} ${y} Q ${x + curve} ${y - len * 0.55} ${x + curve * 0.6} ${y - len}`}
-      stroke={stroke}
-      strokeWidth={width}
-      strokeLinecap="round"
-      fill="none"
-    />
+    <g fill="none" strokeLinecap="round">
+      <path d={d} stroke={stroke} strokeWidth={width} />
+      <path d={d} stroke={INK} strokeWidth={Math.max(0.5, width * 0.22)} strokeOpacity={0.5} />
+    </g>
   );
 }
 
@@ -167,6 +209,9 @@ export function Daisy({
         rx={r * petalRatio}
         ry={r * 0.62}
         fill={petalFill}
+        stroke={INK}
+        strokeWidth={0.55}
+        strokeOpacity={0.65}
         transform={`rotate(${a})`}
       />
     );
@@ -174,7 +219,13 @@ export function Daisy({
   return (
     <g transform={`translate(${cx} ${cy})`}>
       {items}
-      <circle r={r * 0.34} fill={centerFill} />
+      <circle r={r * 0.34} fill={centerFill} stroke={INK} strokeWidth={0.6} strokeOpacity={0.7} />
+      {/* glossy anime highlight */}
+      <circle cx={-r * 0.12} cy={-r * 0.12} r={r * 0.09} fill="#ffffff" opacity={0.55} />
+      {/* stippled disc, engraver's fashion */}
+      <circle cx={-r * 0.1} cy={-r * 0.08} r={r * 0.045} fill={INK} opacity={0.4} />
+      <circle cx={r * 0.12} cy={r * 0.06} r={r * 0.045} fill={INK} opacity={0.4} />
+      <circle cx={0} cy={r * 0.14} r={r * 0.04} fill={INK} opacity={0.35} />
     </g>
   );
 }
@@ -210,6 +261,9 @@ export function StarFlower({
           key={i}
           d={`M0 0 Q ${r * 0.34} ${-r * 0.42} 0 ${-r} Q ${-r * 0.34} ${-r * 0.42} 0 0 Z`}
           fill={fill}
+          stroke={INK}
+          strokeWidth={0.55}
+          strokeOpacity={0.65}
           transform={`rotate(${a})`}
         />
       ) : (
@@ -220,6 +274,9 @@ export function StarFlower({
           rx={r * 0.42}
           ry={r * 0.55}
           fill={fill}
+          stroke={INK}
+          strokeWidth={0.55}
+          strokeOpacity={0.65}
           transform={`rotate(${a})`}
         />
       )
@@ -228,7 +285,8 @@ export function StarFlower({
   return (
     <g transform={`translate(${cx} ${cy})`}>
       {items}
-      <circle r={r * 0.22} fill={centerFill} />
+      <circle r={r * 0.22} fill={centerFill} stroke={INK} strokeWidth={0.5} strokeOpacity={0.7} />
+      <circle cx={-r * 0.08} cy={-r * 0.08} r={r * 0.06} fill="#ffffff" opacity={0.5} />
     </g>
   );
 }
@@ -244,7 +302,7 @@ interface SpikeProps {
   angle?: number;
 }
 
-/** A vertical flower spike of stacked buds (lavender, betony, foxglove-ish). */
+/** A vertical flower spike of stacked buds (lavender, betony, sage). */
 export function Spike({
   x,
   y,
@@ -267,7 +325,10 @@ export function Spike({
         rx={rr * 1.15}
         ry={rr}
         fill={fill}
-        opacity={0.92}
+        stroke={INK}
+        strokeWidth={0.5}
+        strokeOpacity={0.55}
+        opacity={0.95}
       />
     );
   }
@@ -304,12 +365,19 @@ export function Umbel({
         <path
           d={`M0 0 Q ${ex * 0.5} ${ey * 0.8} ${ex} ${ey}`}
           stroke={stroke}
-          strokeWidth={1.4}
+          strokeWidth={1.3}
           fill="none"
         />
-        <circle cx={ex} cy={ey} r={dotR} fill={dotFill} />
-        <circle cx={ex * 0.92 - 4} cy={ey - 3} r={dotR * 0.7} fill={dotFill} opacity={0.85} />
-        <circle cx={ex * 0.92 + 4} cy={ey - 3} r={dotR * 0.7} fill={dotFill} opacity={0.85} />
+        <path
+          d={`M0 0 Q ${ex * 0.5} ${ey * 0.8} ${ex} ${ey}`}
+          stroke={INK}
+          strokeWidth={0.4}
+          strokeOpacity={0.5}
+          fill="none"
+        />
+        <circle cx={ex} cy={ey} r={dotR} fill={dotFill} stroke={INK} strokeWidth={0.5} strokeOpacity={0.6} />
+        <circle cx={ex * 0.92 - 4} cy={ey - 3} r={dotR * 0.7} fill={dotFill} stroke={INK} strokeWidth={0.4} strokeOpacity={0.55} opacity={0.9} />
+        <circle cx={ex * 0.92 + 4} cy={ey - 3} r={dotR * 0.7} fill={dotFill} stroke={INK} strokeWidth={0.4} strokeOpacity={0.55} opacity={0.9} />
       </g>
     );
   }
@@ -326,7 +394,7 @@ interface BellProps {
   lip?: string;
 }
 
-/** A drooping bell flower (comfrey, foxglove, henbane-ish). */
+/** A drooping bell flower (comfrey, foxglove). */
 export function Bell({ cx, cy, w, h, fill, angle = 0, lip }: BellProps) {
   return (
     <g transform={`translate(${cx} ${cy}) rotate(${angle})`}>
@@ -334,10 +402,17 @@ export function Bell({ cx, cy, w, h, fill, angle = 0, lip }: BellProps) {
         d={`M${-w * 0.35} 0 Q ${-w * 0.6} ${h * 0.55} ${-w * 0.5} ${h}
            L ${w * 0.5} ${h} Q ${w * 0.6} ${h * 0.55} ${w * 0.35} 0 Z`}
         fill={fill}
+        stroke={INK}
+        strokeWidth={0.7}
+        strokeOpacity={0.7}
+        strokeLinejoin="round"
       />
       {lip && (
-        <ellipse cx={0} cy={h} rx={w * 0.52} ry={h * 0.16} fill={lip} />
+        <ellipse cx={0} cy={h} rx={w * 0.52} ry={h * 0.16} fill={lip} stroke={INK} strokeWidth={0.5} strokeOpacity={0.6} />
       )}
+      {/* fluting lines */}
+      <path d={`M${-w * 0.16} ${h * 0.12} L${-w * 0.2} ${h * 0.82}`} stroke={INK} strokeWidth={0.4} strokeOpacity={0.45} fill="none" />
+      <path d={`M${w * 0.16} ${h * 0.12} L${w * 0.2} ${h * 0.82}`} stroke={INK} strokeWidth={0.4} strokeOpacity={0.45} fill="none" />
     </g>
   );
 }
@@ -376,7 +451,15 @@ export function BerryCluster({
     const [px, py] = positions[i];
     items.push(
       <g key={i}>
-        <circle cx={px * r} cy={py * r} r={r} fill={fill} />
+        <circle
+          cx={px * r}
+          cy={py * r}
+          r={r}
+          fill={fill}
+          stroke={INK}
+          strokeWidth={0.5}
+          strokeOpacity={0.6}
+        />
         {shine && (
           <circle cx={px * r - r * 0.3} cy={py * r - r * 0.3} r={r * 0.25} fill={shine} opacity={0.8} />
         )}
@@ -386,10 +469,26 @@ export function BerryCluster({
   return <g transform={`translate(${cx} ${cy})`}>{items}</g>;
 }
 
-/** Soft mound of earth / grass at the plant's base. */
+/** Hatched ground marks at the plant's base, engraver's fashion. */
 export function Ground({ fill }: { fill: string }) {
+  const tufts = [];
+  for (let i = 0; i < 9; i++) {
+    const gx = 62 + i * 9.5;
+    const lean = (i % 3) - 1;
+    tufts.push(
+      <path
+        key={i}
+        d={`M${gx} 186 Q ${gx + lean * 2} 181 ${gx + lean * 3.5} 177`}
+        strokeWidth={0.9}
+      />
+    );
+  }
   return (
-    <ellipse cx={100} cy={184} rx={52} ry={9} fill={fill} opacity={0.55} />
+    <g stroke={fill} strokeLinecap="round" fill="none" opacity={0.8}>
+      <path d="M50 185 Q 100 190 150 185" strokeWidth={1.3} />
+      <path d="M64 189 Q 100 193 136 189" strokeWidth={0.8} opacity={0.6} />
+      {tufts}
+    </g>
   );
 }
 

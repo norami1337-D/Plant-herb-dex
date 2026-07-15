@@ -115,7 +115,7 @@ export function DetailPage() {
           <HerbArt
             herbId={herb.id}
             planet={herb.planet}
-            withHalo={false}
+            label={herb.latinName}
             className="detail__art"
           />
         </motion.div>

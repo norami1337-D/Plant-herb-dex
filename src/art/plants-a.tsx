@@ -1,4 +1,5 @@
 import {
+  INK,
   Leaf,
   ToothLeaf,
   Frond,
@@ -105,8 +106,8 @@ export function BurdockArt() {
     return (
       <g>
         {spikes}
-        <circle cx={cx} cy={cy} r={r} fill={fill} />
-        <circle cx={cx} cy={cy - r * 0.34} r={r * 0.5} fill="#b56ad0" opacity={0.9} />
+        <circle cx={cx} cy={cy} r={r} fill={fill} stroke={INK} strokeWidth={0.6} strokeOpacity={0.65} />
+        <circle cx={cx} cy={cy - r * 0.34} r={r * 0.5} fill="#b56ad0" opacity={0.9} stroke={INK} strokeWidth={0.4} strokeOpacity={0.5} />
       </g>
     );
   };
@@ -191,6 +192,9 @@ export function CleaversArt() {
           rx={2.6}
           ry={r}
           fill={fill}
+          stroke={INK}
+          strokeWidth={0.45}
+          strokeOpacity={0.55}
           transform={`rotate(${a})`}
         />
       );

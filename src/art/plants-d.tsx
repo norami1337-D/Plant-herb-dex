@@ -1,4 +1,5 @@
 import {
+  INK,
   Leaf,
   ToothLeaf,
   Frond,
@@ -21,16 +22,17 @@ export function PoppyArt() {
       <ToothLeaf x={112} y={150} len={32} width={10} angle={-50} fill="#5f8d53" teeth={6} vein="#8fbd82" />
       {/* open bloom */}
       <g transform="translate(86 74)">
-        <ellipse cx={-11} cy={2} rx={15} ry={17} fill="#d8362a" transform="rotate(-18)" />
-        <ellipse cx={11} cy={2} rx={15} ry={17} fill="#e64533" transform="rotate(18)" />
-        <ellipse cx={-6} cy={-7} rx={13} ry={16} fill="#ef5540" transform="rotate(-8)" />
-        <ellipse cx={7} cy={-7} rx={13} ry={16} fill="#f4634d" transform="rotate(10)" />
-        <circle r={6} fill="#2c2233" />
+        <ellipse cx={-11} cy={2} rx={15} ry={17} fill="#d8362a" transform="rotate(-18)" stroke={INK} strokeWidth={0.6} strokeOpacity={0.6} />
+        <ellipse cx={11} cy={2} rx={15} ry={17} fill="#e64533" transform="rotate(18)" stroke={INK} strokeWidth={0.6} strokeOpacity={0.6} />
+        <ellipse cx={-6} cy={-7} rx={13} ry={16} fill="#ef5540" transform="rotate(-8)" stroke={INK} strokeWidth={0.6} strokeOpacity={0.6} />
+        <ellipse cx={7} cy={-7} rx={13} ry={16} fill="#f4634d" transform="rotate(10)" stroke={INK} strokeWidth={0.6} strokeOpacity={0.6} />
+        <circle r={6} fill="#2c2233" stroke={INK} strokeWidth={0.5} strokeOpacity={0.6} />
         <circle r={2.6} fill="#584a68" />
+        <circle cx={-1.6} cy={-1.6} r={1} fill="#ffffff" opacity={0.5} />
       </g>
       {/* nodding bud */}
       <g transform="translate(124 104) rotate(38)">
-        <ellipse rx={7} ry={10} fill="#5f8d53" />
+        <ellipse rx={7} ry={10} fill="#5f8d53" stroke={INK} strokeWidth={0.6} strokeOpacity={0.65} />
         <path d="M-6 -4 Q 0 -12 6 -4" stroke="#7fae6d" strokeWidth={1.6} fill="none" />
       </g>
     </g>
@@ -125,8 +127,8 @@ export function ThymeArt() {
     for (let i = 0; i < n; i++) {
       items.push(
         <g key={i}>
-          <ellipse cx={-3.5} cy={-i * 6.5} rx={2.8} ry={4.2} fill="#5c8a53" transform={`rotate(-24 ${-3.5} ${-i * 6.5})`} />
-          <ellipse cx={3.5} cy={-i * 6.5 - 3} rx={2.8} ry={4.2} fill="#679760" transform={`rotate(24 ${3.5} ${-i * 6.5 - 3})`} />
+          <ellipse cx={-3.5} cy={-i * 6.5} rx={2.8} ry={4.2} fill="#5c8a53" stroke={INK} strokeWidth={0.4} strokeOpacity={0.55} transform={`rotate(-24 ${-3.5} ${-i * 6.5})`} />
+          <ellipse cx={3.5} cy={-i * 6.5 - 3} rx={2.8} ry={4.2} fill="#679760" stroke={INK} strokeWidth={0.4} strokeOpacity={0.55} transform={`rotate(24 ${3.5} ${-i * 6.5 - 3})`} />
         </g>
       );
     }
@@ -144,10 +146,10 @@ export function ThymeArt() {
       {sprig(96, 184, 4, 11)}
       {sprig(118, 182, -8, 10)}
       {sprig(134, 180, -20, 8)}
-      <ellipse cx={62} cy={116} rx={7} ry={9} fill="#c48bd6" />
-      <ellipse cx={93} cy={102} rx={8} ry={10} fill="#cd97de" />
-      <ellipse cx={124} cy={106} rx={7.4} ry={9.4} fill="#c48bd6" />
-      <ellipse cx={143} cy={122} rx={6.4} ry={8.2} fill="#bb7fce" />
+      <ellipse cx={62} cy={116} rx={7} ry={9} fill="#c48bd6" stroke={INK} strokeWidth={0.5} strokeOpacity={0.6} />
+      <ellipse cx={93} cy={102} rx={8} ry={10} fill="#cd97de" stroke={INK} strokeWidth={0.5} strokeOpacity={0.6} />
+      <ellipse cx={124} cy={106} rx={7.4} ry={9.4} fill="#c48bd6" stroke={INK} strokeWidth={0.5} strokeOpacity={0.6} />
+      <ellipse cx={143} cy={122} rx={6.4} ry={8.2} fill="#bb7fce" stroke={INK} strokeWidth={0.5} strokeOpacity={0.6} />
       <circle cx={90} cy={98} r={2} fill="#efd9f5" />
       <circle cx={126} cy={102} r={1.8} fill="#efd9f5" />
     </g>
@@ -199,10 +201,10 @@ export function VervainArt() {
       ].map(([x, y, rot], i) => (
         <g key={i} transform={`translate(${x} ${y}) rotate(${rot})`}>
           <line x1={0} y1={16} x2={0} y2={-22} stroke="#6f9a5d" strokeWidth={2} strokeLinecap="round" />
-          <circle cx={-2.6} cy={-8} r={2.6} fill="#b89ae0" />
-          <circle cx={2.6} cy={-13} r={2.6} fill="#c3a8e6" />
-          <circle cx={-2.2} cy={-18} r={2.3} fill="#cdb5eb" />
-          <circle cx={1.8} cy={-22} r={2} fill="#d8c4f0" />
+          <circle cx={-2.6} cy={-8} r={2.6} fill="#b89ae0" stroke={INK} strokeWidth={0.4} strokeOpacity={0.55} />
+          <circle cx={2.6} cy={-13} r={2.6} fill="#c3a8e6" stroke={INK} strokeWidth={0.4} strokeOpacity={0.55} />
+          <circle cx={-2.2} cy={-18} r={2.3} fill="#cdb5eb" stroke={INK} strokeWidth={0.4} strokeOpacity={0.55} />
+          <circle cx={1.8} cy={-22} r={2} fill="#d8c4f0" stroke={INK} strokeWidth={0.4} strokeOpacity={0.55} />
         </g>
       ))}
     </g>
@@ -265,7 +267,7 @@ export function WormwoodArt() {
       ].map(([x, y, rot], i) => (
         <g key={i} transform={`translate(${x} ${y}) rotate(${rot})`}>
           {[0, 1, 2, 3, 4].map((j) => (
-            <circle key={j} cx={j % 2 ? 2.4 : -2.4} cy={-j * 6} r={2.6} fill="#cfb64a" opacity={0.9} />
+            <circle key={j} cx={j % 2 ? 2.4 : -2.4} cy={-j * 6} r={2.6} fill="#cfb64a" opacity={0.9} stroke={INK} strokeWidth={0.4} strokeOpacity={0.55} />
           ))}
         </g>
       ))}

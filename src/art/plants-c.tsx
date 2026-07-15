@@ -1,4 +1,5 @@
 import {
+  INK,
   Leaf,
   ToothLeaf,
   Stem,
@@ -20,6 +21,9 @@ export function HorehoundArt() {
           cy={Math.sin((a * Math.PI) / 180) * r * 0.55}
           r={3}
           fill="#f2efe4"
+          stroke={INK}
+          strokeWidth={0.5}
+          strokeOpacity={0.6}
         />
       ))}
     </g>
@@ -94,7 +98,7 @@ export function LavenderArt() {
         [118, 56],
         [132, 72]
       ].map(([x, y], i) => (
-        <ellipse key={i} cx={x} cy={y} rx={3} ry={6} fill="#a58ce0" />
+        <ellipse key={i} cx={x} cy={y} rx={3} ry={6} fill="#a58ce0" stroke={INK} strokeWidth={0.45} strokeOpacity={0.55} />
       ))}
       <Leaf x={84} y={168} len={26} width={4} angle={50} fill="#8fa584" />
       <Leaf x={96} y={162} len={26} width={4} angle={-46} fill="#98ad8d" />
@@ -181,9 +185,9 @@ export function MulleinArt() {
       <Leaf x={116} y={188} len={62} width={23} angle={-16} fill="#abbf9d" vein="#cdddc2" />
       <Stem x={100} y={180} len={126} curve={0} stroke="#9aad8b" width={7} />
       <Spike x={100} y={126} height={68} fill="#e9c93e" buds={15} budR={6} taper={0.35} />
-      <circle cx={97} cy={96} r={3} fill="#f7dd6d" />
-      <circle cx={104} cy={80} r={2.6} fill="#f7dd6d" />
-      <circle cx={98} cy={64} r={2.2} fill="#f7dd6d" />
+      <circle cx={97} cy={96} r={3} fill="#f7dd6d" stroke={INK} strokeWidth={0.45} strokeOpacity={0.55} />
+      <circle cx={104} cy={80} r={2.6} fill="#f7dd6d" stroke={INK} strokeWidth={0.45} strokeOpacity={0.55} />
+      <circle cx={98} cy={64} r={2.2} fill="#f7dd6d" stroke={INK} strokeWidth={0.45} strokeOpacity={0.55} />
     </g>
   );
 }
@@ -226,10 +230,10 @@ export function PlantainArt() {
       <Leaf x={100} y={190} len={70} width={24} angle={0} fill="#5a9c54" vein="#8fc584" />
       <Stem x={88} y={182} len={98} curve={-10} stroke="#7cab6a" width={2.8} />
       <Stem x={112} y={182} len={108} curve={10} stroke="#7cab6a" width={2.8} />
-      <ellipse cx={83} cy={72} rx={5} ry={20} fill="#8d7d5c" />
-      <ellipse cx={83} cy={64} rx={6.4} ry={10} fill="#b0a17c" opacity={0.85} />
-      <ellipse cx={118} cy={62} rx={5} ry={22} fill="#8d7d5c" />
-      <ellipse cx={118} cy={52} rx={6.4} ry={11} fill="#b0a17c" opacity={0.85} />
+      <ellipse cx={83} cy={72} rx={5} ry={20} fill="#8d7d5c" stroke={INK} strokeWidth={0.6} strokeOpacity={0.6} />
+      <ellipse cx={83} cy={64} rx={6.4} ry={10} fill="#b0a17c" opacity={0.85} stroke={INK} strokeWidth={0.5} strokeOpacity={0.55} />
+      <ellipse cx={118} cy={62} rx={5} ry={22} fill="#8d7d5c" stroke={INK} strokeWidth={0.6} strokeOpacity={0.6} />
+      <ellipse cx={118} cy={52} rx={6.4} ry={11} fill="#b0a17c" opacity={0.85} stroke={INK} strokeWidth={0.5} strokeOpacity={0.55} />
     </g>
   );
 }

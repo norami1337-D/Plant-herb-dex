@@ -1,4 +1,5 @@
 import {
+  INK,
   Leaf,
   ToothLeaf,
   Frond,
@@ -36,7 +37,7 @@ export function DandelionArt() {
     return (
       <g>
         {seeds}
-        <circle cx={cx} cy={cy} r={3.4} fill="#cbc7b4" />
+        <circle cx={cx} cy={cy} r={3.4} fill="#cbc7b4" stroke={INK} strokeWidth={0.5} strokeOpacity={0.6} />
       </g>
     );
   };
@@ -172,8 +173,8 @@ export function FoxgloveArt() {
       <Stem x={100} y={182} len={126} curve={2} stroke="#5d8a4e" width={4} />
       {bells}
       {/* budding tip */}
-      <ellipse cx={100} cy={58} rx={4} ry={6} fill="#9a4a90" />
-      <ellipse cx={101} cy={48} rx={3} ry={4.6} fill="#844080" />
+      <ellipse cx={100} cy={58} rx={4} ry={6} fill="#9a4a90" stroke={INK} strokeWidth={0.5} strokeOpacity={0.6} />
+      <ellipse cx={101} cy={48} rx={3} ry={4.6} fill="#844080" stroke={INK} strokeWidth={0.5} strokeOpacity={0.6} />
     </g>
   );
 }
@@ -186,6 +187,9 @@ export function GarlicArt() {
       <path
         d="M100 182 Q 74 176 76 152 Q 78 132 100 128 Q 122 132 124 152 Q 126 176 100 182 Z"
         fill="#efe8dc"
+        stroke={INK}
+        strokeWidth={0.9}
+        strokeOpacity={0.7}
       />
       <path d="M100 130 Q 96 152 96 180" stroke="#cfc2ae" strokeWidth={1.6} fill="none" />
       <path d="M100 130 Q 108 152 108 180" stroke="#cfc2ae" strokeWidth={1.6} fill="none" />

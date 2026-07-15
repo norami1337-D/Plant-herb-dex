@@ -426,7 +426,7 @@ input {
   position: absolute;
   inset: 0;
   background: var(--card-gradient, linear-gradient(#222, #333));
-  opacity: 0.28;
+  opacity: 0.22;
 }
 
 .herb-card__halo::after {
