@@ -169,7 +169,7 @@ export function DetailPage() {
         </ul>
       </Section>
 
-      <Section icon="⚗" title="Culpeper's Remedies">
+      <Section icon="⚗" title="Remedies & Preparations">
         {herb.remedies.map((remedy) => (
           <div key={remedy} className="remedy">
             {remedy}
@@ -215,9 +215,10 @@ export function DetailPage() {
         </Section>
       )}
 
-      <p className="culpeper-note">
-        Drawn from Nicholas Culpeper's <em>Complete Herbal</em> (1653). Historical
-        lore for study and delight — not a substitute for modern medical advice.
+      <p className="herbal-note">
+        A modern retelling of the classic materia medica of seventeenth-century
+        herbalism. Historical lore for study and delight — not a substitute for
+        modern medical advice.
       </p>
 
       <div className="page-pad-bottom" />

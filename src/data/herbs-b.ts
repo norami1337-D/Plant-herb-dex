@@ -27,14 +27,13 @@ export const HERBS_B: Herb[] = [
       "Cleansing brew for pimples, eruptions, and sluggish skin"
     ],
     remedies: [
-      "A decoction of the whole plant 'openeth the passages of the urine both in young and old' and 'wonderfully openeth the uritories.'",
-      "The juice or broth taken freely 'procureth rest and sleep to bodies distempered by the heat of ague fits.'",
-      "The leaves eaten as a spring salad with oil and vinegar cleanse the blood after winter's heavy diet.",
-      "The distilled water was drunk in pestilential fevers, and used to wash the sores.",
-      "Roasted root, ground and brewed, remains a wholesome coffee for a weary liver."
+      "Liver decoction: the chopped root simmered fifteen minutes and drunk before meals — the classic opener of a sluggish liver and gall.",
+      "Dandelion coffee: the root roasted dark, ground, and brewed; a wholesome bitter drink for a liver wearied by rich living.",
+      "Spring salad: young leaves dressed with oil and vinegar to cleanse the blood after winter's heavy diet.",
+      "Water-moving tea: an infusion of the leaves as a mineral-rich diuretic — gentle enough for regular use."
     ],
     history:
-      "Culpeper set dandelion 'under the dominion of Jupiter,' the planet that governs the liver, and delighted in telling how foreign physicians were not so selfish as the English college — 'they would communicate the knowledge of this herb to the poor.' Its punning French name pissenlit celebrates the diuretic power that modern trials have confirmed; few weeds have earned so honest a pharmacopoeia entry.",
+      "The old astrologers set dandelion under Jupiter, the planet that governs the liver, and herbalists of the day grumbled that continental physicians shared knowledge of this free medicine with the poor far more readily than the London college cared to. Its punning French name pissenlit celebrates the diuretic power that modern trials have confirmed; few weeds have earned so honest a pharmacopoeia entry.",
     warnings: [
       "Those with gallstones or blocked bile ducts should consult a physician first",
       "May intensify diuretic and lithium medication",
@@ -64,17 +63,17 @@ export const HERBS_B: Herb[] = [
       "Gripe-water herb: eases colic and wind in infants and elders alike",
       "Stays hiccups and settles a queasy stomach",
       "Encourages milk in nursing mothers",
-      "Boiled in broth to stay vomiting",
+      "Traditional remedy to stay vomiting",
       "Seed chewed to sweeten the breath"
     ],
     remedies: [
-      "The decoction of the seed in wine, drunk, 'stayeth the hiccough' and 'easeth pains and windiness.'",
-      "Dill boiled and drunk 'is good to ease swellings and pains; it also stayeth the belly and stomach from casting' (vomiting).",
-      "The seed, steeped and given in water, is the ancient gripe-water for children's colic.",
-      "The oil of dill, anointed, 'procureth rest' — rubbed on the temples of the sleepless."
+      "Gripe water: the seed lightly crushed and steeped in hot water, cooled and given by the spoonful — the ancient answer to infant colic, and the ancestor of the pharmacy bottle.",
+      "Hiccup tea: a warm infusion of the seed, sipped slowly, was the standard remedy for hiccups and windy spasms.",
+      "Nursing tea: seed infusion taken by nursing mothers to encourage the flow of milk.",
+      "Rest-bringing oil: dill oil rubbed on the temples was an old aid for the sleepless."
     ],
     history:
-      "Dill was currency enough that the Pharisees tithed it, and mediaeval brides tucked it in their shoes for luck. As a charm it was hung against witchcraft: 'Vervain and dill / hinder witches of their will.' Culpeper gave it to Mercury, ruler of quick digestion and the nerves, calling it 'a gallant expeller of wind.' Its lulling seeds still flavour gripe-water today.",
+      "Dill was currency enough that the Pharisees tithed it, and mediaeval brides tucked it in their shoes for luck. As a charm it was hung against witchcraft: 'Vervain and dill / hinder witches of their will.' The astrological tradition gave it to Mercury, governor of quick digestion and the nerves, prizing it as a gallant expeller of wind. Its lulling seeds flavour gripe-water still.",
     warnings: [
       "Culinary amounts are safe in pregnancy but concentrated seed preparations should be avoided",
       "May lower blood sugar — caution with diabetic medication",
@@ -103,18 +102,18 @@ export const HERBS_B: Herb[] = [
     uses: [
       "Elderflower tea to sweat out colds, flu, and fevers",
       "Clears stubborn catarrh of the nose and sinuses",
-      "Berry rob (syrup) as a winter shield against chills",
-      "Flower water to cool sunburn, freckles, and hot skin",
+      "Berry syrup as a winter shield against chills",
+      "Flower water to cool sunburn and hot skin",
       "Ointment of leaves for bruises, sprains, and chilblains"
     ],
     remedies: [
-      "The flowers steeped and drunk hot at bedtime provoke a kindly sweat that 'expelleth the disease' of colds and agues.",
-      "A rob of the berries, boiled thick with sugar, taken by spoonfuls in winter against coughs and sore throats.",
-      "The distilled water of the flowers 'cleanseth the skin from sun-burning, freckles, morphew, or the like.'",
-      "The young leaves boiled in oil or lard make the old green Unguentum Sambuci for chilblains and bruises."
+      "Fever tea: the dried flowers steeped and drunk hot at bedtime provoke a kindly sweat that helps carry a cold or flu through its course.",
+      "Elderberry syrup: the ripe berries simmered and thickened with honey, taken by the spoonful through winter against coughs and sore throats — a use modern trials support.",
+      "Skin water: the distilled or infused flower water as a classic cooling wash for sunburn, freckles, and irritated skin.",
+      "Green ointment: young leaves simmered in oil or lard — the traditional salve for chilblains and bruises."
     ],
     history:
-      "No tree gathered more folklore: the Elder-Mother dwelt within it, and none dared cut a bough without asking her leave. Culpeper assigned elder to Venus and thought it needless to describe — 'every boy that plays with a pop-gun will not mistake another tree for the elder.' Whole villages were physicked from this one tree, 'the medicine chest of the country people'; modern trials uphold the berries against influenza.",
+      "No tree gathered more folklore: the Elder-Mother dwelt within it, and none dared cut a bough without asking her leave. Every herbalist of the old school knew it on sight — the tree every boy with a pop-gun could find — and whole villages were physicked from it: flowers, berries, leaves, and bark each with their office. It earned the name 'the medicine chest of the country people,' and its berries hold their place against influenza to this day.",
     warnings: [
       "Raw or unripe berries, leaves, and bark contain cyanogenic glycosides — always cook berries",
       "Bark and root purges are violent and obsolete: do not use",
@@ -143,17 +142,17 @@ export const HERBS_B: Herb[] = [
       "The eye-herb without rival: for weak, weary, and watery eyes",
       "Compresses for inflamed and sticky eyes",
       "Dries streaming catarrh of hay fever and head colds",
-      "Taken inwardly to 'strengthen the brain' and memory",
+      "Taken inwardly of old to 'strengthen the brain' and memory",
       "Snuff of the dried herb to clear a stuffed head"
     ],
     remedies: [
-      "The juice or distilled water of eyebright, 'taken inwardly in white wine or broth, or dropped into the eyes... helpeth all infirmities of the eyes that cause dimness of sight.'",
-      "Eyebright tunned up with strong beer — a household ale drunk daily 'that it may be drank most conveniently' for the sight.",
-      "The powdered herb mixed with sugar, mace, and fennel seed, taken morning and evening, 'helpeth the memory and cleareth the sight.'",
-      "A cooled, well-strained infusion as an eye-bath for tired, reddened eyes (use sterile preparations only)."
+      "Hay-fever tea: an infusion of the dried herb, drunk freely, to dry streaming eyes and nose in allergy season — its chief modern use.",
+      "Eye compress: cooled, well-strained tea on a clean cloth laid over closed, tired eyes (for actual eye-baths, use only sterile commercial preparations).",
+      "Eyebright ale: the herb was once brewed into household beer so the sight might be strengthened with every daily draught.",
+      "Memory powder: the dried herb powdered with fennel seed and a little sugar, taken morning and evening — an old regimen for clearing head and sight together."
     ],
     history:
-      "Named for Euphrosyne, Grace of gladness, eyebright rose to fame on the doctrine of signatures — its bright-eyed flower proclaiming its office. Milton has the archangel Michael purge Adam's sight with 'euphrasy and rue.' Culpeper, placing it under the Sun in Leo, jested that if the herb were as much used as neglected, 'it would half spoil the spectacle-makers' trade.'",
+      "Named for Euphrosyne, Grace of gladness, eyebright rose to fame on the doctrine of signatures — its bright-eyed flower proclaiming its office. Milton has the archangel Michael purge Adam's sight with 'euphrasy and rue.' The astrologers filed it under the Sun in Leo, the luminary that rules the eyes, and one herbalist of the age quipped that were it as much used as neglected, it would half spoil the spectacle-makers' trade.",
     warnings: [
       "Never drop homemade preparations into the eyes — use only sterile commercial products",
       "Not recommended in pregnancy for lack of safety data",
@@ -183,18 +182,18 @@ export const HERBS_B: Herb[] = [
       "Seeds chewed or brewed to break wind and ease colic",
       "Settles the stomach after rich meals",
       "Traditional aid to nursing mothers for milk flow",
-      "Anciently drunk 'to make people lean that are too fat'",
-      "Washes and drops for dim and weary eyes",
+      "Anciently drunk to lighten the body of excess weight",
+      "Traditional washes for dim and weary eyes",
       "Loosens phlegm in wheezy coughs"
     ],
     remedies: [
-      "Fennel seed boiled in water 'stayeth the hiccup and taketh away the loathings which oftentimes happen to the stomachs of sick persons.'",
-      "The seed and root boiled in barley water and drunk by nursing mothers 'increaseth their milk and maketh it more wholesome for the child.'",
-      "The leaves or seed boiled in barley water was given 'to those that are grown fat, to abate their unwieldiness and make them more gaunt and lank.'",
-      "The distilled water of the whole herb dropped into the eyes 'cleanseth them from mists and films that hinder the sight.'"
+      "After-dinner seeds: a pinch of fennel seed chewed after meals, or brewed as a tea, to break wind and quiet a queasy, overloaded stomach.",
+      "Nursing barley-water: seed and root simmered in barley water — the time-honoured drink for nursing mothers to enrich and increase milk.",
+      "The lightening draught: fennel boiled in barley water was the old regimen 'for those grown fat, to make them more gaunt and lank' — the seventeenth century's diet tea.",
+      "Fish herb: cooking fennel with fish is old kitchen physic, held to carry off the heavy, phlegmy humours that fish were thought to breed."
     ],
     history:
-      "Prometheus smuggled fire from heaven in a fennel stalk, and Greek athletes ate the seed for strength without weight. Puritans nibbled 'meeting seeds' through long sermons to stay hunger. Culpeper set fennel under 'Mercury in Virgo' and swore 'one good old fashion is not yet left off, viz. to boil fennel with fish' — to consume the phlegmy humours fish engender. Its gripe-water fame endures.",
+      "Prometheus smuggled fire from heaven in a fennel stalk, and Greek athletes ate the seed for strength without weight. Puritans nibbled 'meeting seeds' through long sermons to stay hunger. The astrological herbalists set fennel under Mercury in Virgo and approved the enduring custom of boiling it with fish. Its gripe-water fame endures in every pharmacy.",
     warnings: [
       "Medicinal doses should be avoided in pregnancy (culinary use is fine)",
       "Estrogenic activity — caution with hormone-sensitive conditions",
@@ -213,7 +212,7 @@ export const HERBS_B: Herb[] = [
       "migraine",
       "headache",
       "fever",
-      "women's complaints",
+      "menstrual complaints",
       "vertigo",
       "melancholy"
     ],
@@ -221,20 +220,20 @@ export const HERBS_B: Herb[] = [
     description:
       "A bushy, aromatic herb with soft yellow-green leaves cut like a chrysanthemum's, and sprays of small daisy flowers with stubby white rays about a golden disc. Its bitter scent hangs about old cottage gardens, where it was planted close to the door — and to the medicine shelf.",
     uses: [
-      "The migraine herb: leaves eaten to ward off sick headaches",
+      "The migraine herb: leaves eaten to ward off recurring sick headaches",
       "Anciently given to drive out fevers, whence its name",
-      "Womb-herb of the midwives for obstructions and afterbirth pains",
-      "Eases vertigo and 'the swimming of the head'",
+      "Traditional women's herb for menstrual obstructions and afterpains",
+      "Eases vertigo and 'swimming of the head'",
       "Warm compresses for griping and colic"
     ],
     remedies: [
-      "A fresh leaf or two eaten daily in bread and butter — the famous country custom against recurring megrim (migraine).",
-      "The decoction of the herb in wine with nutmeg, drunk, 'is an especial remedy against all pains of the head coming of a cold cause.'",
-      "The herb boiled in white wine was Culpeper's 'general strengthener of the womb,' set to 'cleanse it of all manner of obstructions.'",
-      "Bruised leaves applied to the crown of the head were held to ease headache and vertigo (the leaves may blister — see warnings)."
+      "The daily leaf: one or two fresh leaves eaten each day in bread and butter — the famous country regimen for preventing migraine, now vindicated by clinical trials (capsules spare the mouth).",
+      "Headache decoction: the herb simmered in wine with a little nutmeg was the traditional course for stubborn headaches of a cold cause.",
+      "Women's tea: warm infusions were the midwives' standby for delayed courses and afterbirth pains.",
+      "Compress: cloths wrung from the hot decoction laid over the belly for colic and griping."
     ],
     history:
-      "Parthenium recalls the Parthenon: legend says the herb saved a workman who fell from its walls. Its English name is 'febrifuge' worn smooth by country tongues. Culpeper claimed it for 'Venus, who commands this herb' as a champion of women's ailments; three centuries later, controlled trials of feverfew leaf for migraine prevention made it one of the first folk remedies vindicated by modern medicine.",
+      "Parthenium recalls the Parthenon: legend says the herb saved a workman who fell from its walls. Its English name is 'febrifuge' worn smooth by country tongues. The old astrologers claimed it for Venus, guardian of women's ailments, and made it a chief herb of the birthing room. Three centuries later, controlled trials of feverfew leaf for migraine prevention made it one of the first folk remedies vindicated by modern medicine.",
     warnings: [
       "Fresh leaves can cause mouth ulcers — many prefer capsules",
       "Never use during pregnancy — it stimulates the womb",
@@ -259,19 +258,19 @@ export const HERBS_B: Herb[] = [
     description:
       "A tall, fatal beauty of woodland clearings: a soft grey rosette that sends up a spire of drooping purple bells, each throat freckled and white-lipped, beloved of bees. Every part of the plant is deadly poison — and from it medicine drew one of its greatest drugs.",
     uses: [
-      "HISTORICAL ONLY — Culpeper's ointments for scrofulous sores and fresh wounds",
+      "HISTORICAL ONLY — ointments for scrofulous sores and slow-healing wounds",
       "HISTORICAL ONLY — violent purges, long abandoned",
       "Source of digitalis glycosides used in modern cardiology under strict medical control",
       "Grown today for beauty and for the bees — never for home medicine"
     ],
     remedies: [
-      "Culpeper: an ointment of the herb 'is one of the best remedies for a scabby head that is.' — recorded for history, never to be repeated.",
-      "The bruised herb or juice was applied to cleanse old sores and heal fresh wounds.",
+      "The seventeenth-century herbals record foxglove ointments for scabby heads and old sores — noted here for history, never to be repeated.",
+      "The bruised herb was likewise applied to cleanse old ulcers and fresh wounds; its era regarded it, outwardly used, as gentle and cleansing.",
       "In 1785 William Withering published his account of foxglove for dropsy — the discovery that its poison, exactly measured, strengthens a failing heart.",
       "There is no safe household preparation of foxglove. None."
     ],
     history:
-      "The 'folks' gloves' — fairy gloves — of English woods, its bells said to ring for the little people. Culpeper placed it under Venus and used it outwardly, wisely noting it 'is of a gentle cleansing nature.' The true revolution came when Withering, tipped off by a Shropshire wise-woman's dropsy cure, tamed foxglove into digitalis: the drug that taught medicine the meaning of dosage, where remedy and poison are one plant apart.",
+      "The 'folks' gloves' — fairy gloves — of English woods, its bells said to ring for the little people. The herbalists of the old school classed it under Venus and confined it to outward use. The true revolution came when Withering, tipped off by a Shropshire wise-woman's dropsy cure, tamed foxglove into digitalis: the drug that taught medicine the meaning of dosage, where remedy and poison are one plant apart.",
     warnings: [
       "DEADLY POISON: every part of the plant can stop the human heart",
       "Never taken internally in any homemade form — even a small amount of leaf can kill",
@@ -308,13 +307,13 @@ export const HERBS_B: Herb[] = [
       "Bruised cloves applied to bites and stings"
     ],
     remedies: [
-      "Cloves boiled in milk, or the juice in honey, taken nightly against tough coughs and 'to help the lungs.'",
-      "Culpeper: it 'provokes urine and women's courses, helps the biting of mad dogs and other venomous creatures, kills worms in children.'",
-      "A syrup of garlic and honey (equal parts, steeped) — the enduring cottage remedy for winter chest complaints.",
-      "Bruised garlic bound to the soles of the feet was an old fever practice, drawing heat downward from the head."
+      "Honey syrup: crushed cloves steeped in honey overnight, taken by the spoonful — the enduring cottage remedy for winter coughs and raw throats.",
+      "Garlic milk: cloves simmered gently in milk, drunk warm for chest complaints, and the old vehicle for dosing children against worms.",
+      "The traditional accounts credit it with moving urine and the courses, answering venomous bites, and killing worms — the whole arsenal of a heating, opening herb.",
+      "Fever socks: bruised garlic bound to the soles of the feet, an old practice for drawing fever downward from the head."
     ],
     history:
-      "The pyramid-builders were rationed garlic and once struck for more of it; Roman soldiers planted it wherever they camped, dedicating it to Mars — an assignment Culpeper kept, for it is hot and martial 'in the fourth degree.' He praised it as 'the poor man's treacle... a remedy for all diseases and hurts,' though he warned its heat could be 'very violent' in choleric men. Modern science confirms allicin's real antimicrobial power.",
+      "The pyramid-builders were rationed garlic and once struck for more of it; Roman soldiers planted it wherever they camped, dedicating it to Mars, their own god — an assignment the astrologer-herbalists kept, grading it hot and dry to the fourth degree. 'The poor man's treacle,' the old books call it: treacle meaning cure-all, the one remedy every cottage could afford. Modern science confirms allicin's real antimicrobial power.",
     warnings: [
       "Thins the blood: caution with anticoagulants and before surgery",
       "Medicinal doses may upset the stomach; raw cloves can burn skin if left applied",
@@ -345,16 +344,16 @@ export const HERBS_B: Herb[] = [
       "Modern use for mild heart failure, palpitations, and blood pressure",
       "Berries anciently decocted for sore throats and the stone",
       "Flowers and leaves brewed to calm a racing, worried breast",
-      "Astringent haws for fluxes and loosenesses"
+      "Astringent haws for loose bowels"
     ],
     remedies: [
-      "A tea of the flowering tops in May, or of the crushed haws in autumn, taken daily as a slow, faithful strengthener of the heart.",
-      "Culpeper: the seeds bruised and boiled in wine 'are good for inward tormenting pains,' and the distilled water of the flowers 'stays the lask' (flux).",
-      "Syrup of haws — the berries simmered, strained, and thickened with honey — a winter cordial for heart and throat.",
-      "Modern practice: standardised extracts of leaf and flower, taken over months, for the early failing heart (with medical guidance)."
+      "Heart tea: the flowering tops gathered in May, or the crushed haws in autumn, taken daily as a slow, faithful strengthener of the heart.",
+      "Haw syrup: the berries simmered, strained, and thickened with honey — a winter cordial for heart and throat together.",
+      "The older herbals used bruised seeds in wine for inward griping pains, and the flower water to check fluxes — offices long since retired.",
+      "Modern practice: standardised extracts of leaf and flower, taken over months for the early failing heart (always with medical guidance)."
     ],
     history:
-      "Sacred and feared at once: hawthorn crowned the maypole and decked May Day, yet to bring its blossom indoors invited death, for its scent carried a whisper of the plague-pit. The Glastonbury Thorn, sprung from Joseph of Arimathea's staff, flowers each Christmas. Culpeper's age used the haws for the stone and dropsy under Mars; it was the physicians of the nineteenth century who crowned hawthorn the great heart tonic, a use trials now support.",
+      "Sacred and feared at once: hawthorn crowned the maypole and decked May Day, yet to bring its blossom indoors invited death, for its scent carried a whisper of the plague-pit. The Glastonbury Thorn, sprung from Joseph of Arimathea's staff, flowers each Christmas. The old astrologers filed the thorn under warlike Mars and used its haws for the stone; it was the physicians of the nineteenth century who crowned hawthorn the great heart tonic, a use trials now support.",
     warnings: [
       "Anyone with a heart condition must consult a doctor — heart disease is not for self-treatment",
       "May potentiate digoxin, beta-blockers, and blood-pressure drugs",
@@ -384,13 +383,13 @@ export const HERBS_B: Herb[] = [
       "A witch's herb of legend — flying ointments and oracle smoke"
     ],
     remedies: [
-      "Culpeper (outward use only): the leaves boiled in wine and applied 'assuage all inflammations,' and the juice with vinegar eases the raging pain of the gout and headache.",
-      "Quack tooth-drawers burned henbane seed and showed the 'worms' (mere seed-embryos) driven from patients' teeth — a fraud Culpeper's age already suspected.",
+      "The old herbals confined henbane to outward use — leaves boiled and applied to hot inflammations, the juice with vinegar against raging headache and gout — practices recorded here for history alone.",
+      "Quack tooth-drawers burned henbane seed and showed the 'worms' (mere seed-embryos) driven from patients' teeth — a fraud already suspected in its own day.",
       "The 'soporific sponge' of mediaeval surgeons — henbane, opium, and mandrake — was breathed for crude anaesthesia.",
       "There is no safe household use of henbane. None."
     ],
     history:
-      "Under baleful Saturn Culpeper set this herb, warning plainly: 'the herb is indeed under the dominion of Saturn, and I prove it by this argument: All the herbs which delight most to grow in saturnine places are saturnine herbs... whole cart loads of it may be found near the places where they empty the common Jakes.' Priestesses at Delphi may have breathed its smoke; Shakespeare's 'hebenon,' poured in the ear of Hamlet's father, is thought by many to be henbane. From this sinister plant modern medicine extracted scopolamine — poison turned, once more, to careful use.",
+      "The astrologers filed this herb under baleful Saturn with grim logic: the plants of Saturn haunt saturnine places, and henbane grows rankest on dunghills, waste ground, and the edges of graveyards. Priestesses at Delphi may have breathed its smoke; Shakespeare's 'hebenon,' poured in the ear of Hamlet's father, is thought by many to be henbane. From this sinister plant modern medicine extracted scopolamine — poison turned, once more, to careful use.",
     warnings: [
       "DEADLY POISON: causes delirium, racing heart, convulsions, coma, and death",
       "Never taken internally or applied in any homemade form",

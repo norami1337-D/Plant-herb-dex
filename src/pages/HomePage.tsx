@@ -44,7 +44,7 @@ export function HomePage() {
   return (
     <div className="page">
       <header className="dex-header">
-        <div className="dex-header__kicker">Culpeper's Complete Herbal</div>
+        <div className="dex-header__kicker">The Illustrated Materia Medica</div>
         <h1 className="dex-header__title">Herbal Dex</h1>
         <p className="dex-header__sub">
           A living encyclopedia of physick &amp; garden lore

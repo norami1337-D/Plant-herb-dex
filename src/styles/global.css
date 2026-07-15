@@ -960,8 +960,8 @@ input {
   line-height: 1.15;
 }
 
-/* Culpeper quote flourish */
-.culpeper-note {
+/* Closing flourish note */
+.herbal-note {
   margin-top: 18px;
   text-align: center;
   font-family: var(--font-display);

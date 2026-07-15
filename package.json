@@ -2,7 +2,7 @@
   "name": "herbal-dex",
   "private": true,
   "version": "1.0.0",
-  "description": "A collectible herbal encyclopedia based on Culpeper's Complete Herbal",
+  "description": "A collectible illustrated encyclopedia of medicinal herbs and traditional Western materia medica",
   "type": "module",
   "scripts": {
     "dev": "vite",

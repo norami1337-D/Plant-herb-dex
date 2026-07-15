@@ -1,19 +1,21 @@
 # 🌿 Herbal Dex
 
 A collectible, illustrated encyclopedia of medicinal herbs — a "Pokédex" for
-Culpeper's *Complete Herbal* (1653). Built as a mobile-first installable
-web app (PWA) with a Japanese-RPG-inspired visual style: rich gradients,
-glowing planet emblems, drifting spore particles, and hand-drawn SVG
-botanical art.
+the classic materia medica of traditional Western herbalism, retold in modern
+language. Built as a mobile-first installable web app (PWA) with a
+Japanese-RPG-inspired visual style: rich gradients, glowing planet emblems,
+drifting spore particles, and hand-drawn SVG botanical art.
 
 ## Features
 
-- **40 fully detailed herb entries** curated from Culpeper's Complete Herbal:
-  botanical description, traditional uses, Culpeper's remedies, historical
-  notes, modern warnings & contraindications, and related herbs.
-- **Planetary "type system"** — Culpeper assigned every herb a ruling planet
-  (Sun, Moon, Mercury, Venus, Mars, Jupiter, Saturn). Each planet has its own
-  palette, glyph, and glow; filter the dex by planet like elemental types.
+- **40 fully detailed herb entries**, each with a botanical description,
+  traditional uses, remedies & preparations interpreted for the modern
+  reader, historical notes, modern warnings & contraindications, and
+  related herbs.
+- **Planetary "type system"** — the astrological herbalists of the
+  seventeenth century assigned every herb a ruling planet (Sun, Moon,
+  Mercury, Venus, Mars, Jupiter, Saturn). Each planet has its own palette,
+  glyph, and glow; filter the dex by planet like elemental types.
 - **Fast search** by herb name, Latin name, ailment ("headache"), or
   medicinal property ("calming").
 - **Alphabetical browsing** via the A–Z rail.
@@ -43,6 +45,6 @@ npm run preview   # serve the production build
 
 ## Disclaimer
 
-Content is historical herbal lore adapted from a 17th-century text, provided
-for education and delight. It is not medical advice; several historical
-remedies are noted precisely because they are now known to be unsafe.
+Content is a modern interpretation of historical herbal lore, provided for
+education and delight. It is not medical advice; several historical remedies
+are noted precisely because they are now known to be unsafe.

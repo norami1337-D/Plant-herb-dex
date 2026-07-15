@@ -9,10 +9,10 @@ export default defineConfig({
       registerType: "autoUpdate",
       includeAssets: ["icons/icon.svg"],
       manifest: {
-        name: "Herbal Dex — Culpeper's Complete Herbal",
+        name: "Herbal Dex — The Illustrated Materia Medica",
         short_name: "Herbal Dex",
         description:
-          "A collectible illustrated encyclopedia of medicinal herbs, based on Culpeper's Complete Herbal.",
+          "A collectible illustrated encyclopedia of medicinal herbs, retold from the classic materia medica of traditional Western herbalism.",
         theme_color: "#141428",
         background_color: "#0d0d1f",
         display: "standalone",

@@ -21,18 +21,18 @@ export const HERBS_D: Herb[] = [
     uses: [
       "Syrup of the petals for restless coughs and wakeful nights",
       "Gentle quieter of agitation and overwrought nerves",
-      "Cooling in hot fevers and pleurisies of old practice",
+      "Cooling in hot fevers of old practice",
       "The famous scarlet dye of cordials and physic",
       "Emblem of sleep, dreams — and remembrance"
     ],
     remedies: [
-      "Syrup of red poppy petals — the classic soothing spoonful 'to procure rest and sleep' and calm a tickling night cough.",
-      "Culpeper: the petals boiled in water and sugar 'is a pleasing drink in agues, frenzies, and hot fits,' cooling the blood and quieting the spirits.",
-      "The distilled water of the flowers 'is held to be of much good use against surfeits' and hot inflammations.",
-      "A conserve of the fresh petals with sugar was kept for children's fretfulness — an old use modern caution has retired."
+      "Petal syrup: fresh petals steeped in hot water, strained, and thickened with sugar — the classic soothing spoonful for a tickling night cough and a restless head.",
+      "Fever drink: petals infused in water with a little sugar made a pleasing cool drink in hot fevers and agitation.",
+      "Flower water: the distilled water of the petals was kept for surfeits and hot inflammations.",
+      "The old nursery conserve of poppy petals for fretful children is recorded for history — modern caution has retired it."
     ],
     history:
-      "Poppies sprang red in every wheat-field of the old world — Demeter's flower, sleep's flower, and after Flanders, the flower of the fallen. Culpeper set the poppies under the Moon, mistress of sleep and dreams. The corn poppy holds only mild alkaloids, nothing of her dangerous sister's opium; her syrup coloured and calmed a thousand nursery nights. Meconopsis mecum — 'I bring sleep with me.'",
+      "Poppies sprang red in every wheat-field of the old world — Demeter's flower, sleep's flower, and after Flanders, the flower of the fallen. The astrologers set the poppies under the Moon, mistress of sleep and dreams. The corn poppy holds only mild alkaloids, nothing of her dangerous sister's opium; her syrup coloured and calmed a thousand nursery nights. Meconopsis mecum — 'I bring sleep with me.'",
     warnings: [
       "Do not confuse with the opium poppy (Papaver somniferum) — that plant is dangerous and controlled",
       "Not for infants or in pregnancy; historical nursery uses are obsolete",
@@ -68,13 +68,13 @@ export const HERBS_D: Herb[] = [
       "Burned and strewn to sweeten sick-rooms"
     ],
     remedies: [
-      "Culpeper: it 'helpeth a weak memory, and quickeneth the senses' — the flowers taken daily in wine, or the herb smoked as tobacco for coughs and thin rheums.",
-      "A decoction of the herb in wine, the head bathed therewith, comforts 'the cold griefs of the head and brain,' and the same strengthens the hair upon the head.",
-      "Queen of Hungary's Water — rosemary tops distilled in spirit of wine — the celebrated cordial rubbed on temples and limbs for palsies, said to have restored an aged queen to youth.",
-      "The oil, 'a sovereign help' used sparingly, anointed on cold joints and the nape for headache."
+      "Memory tea: a daily infusion of the flowering tops — the herb's ancient office of helping a weak memory and quickening the senses, which modern studies of rosemary's scent have taken seriously and found something in.",
+      "Hair rinse: a strong decoction of the herb, used as a final rinse, to strengthen the hair and rouse the scalp — a use that never left the folk repertoire.",
+      "Queen of Hungary's water: rosemary tops distilled in spirit — the celebrated cordial rubbed on temples and stiff limbs, said to have restored an aged queen to youth.",
+      "Warming rub: the oil, used very sparingly, on cold joints and the nape for tension headache — a little suffices."
     ],
     history:
-      "Where rosemary flourishes, they said, the mistress rules the house. Ophelia's 'rosemary, that's for remembrance' spoke plain truth to Shakespeare's audience: scholars of Greece bound it in their hair at examinations. Culpeper gave it to the Sun — 'the Sun claims privilege in it' — and modern studies of rosemary's scent and memory have, delightfully, taken the old claim seriously and found something in it.",
+      "Where rosemary flourishes, they said, the mistress rules the house. Ophelia's 'rosemary, that's for remembrance' spoke plain truth to Shakespeare's audience: scholars of Greece bound it in their hair at examinations. The astrological herbals give the Sun privilege in this herb — warming, drying, and quickening — and the modern laboratory, testing scent and memory, has returned a quiet nod to the old claim.",
     warnings: [
       "Culinary use is safe; very large medicinal doses can provoke seizures in the susceptible",
       "Essential oil must not be swallowed; avoid in epilepsy and pregnancy in concentrated forms",
@@ -109,13 +109,13 @@ export const HERBS_D: Herb[] = [
       "Cleansing smoke and strewing herb of the sick-room"
     ],
     remedies: [
-      "Sage leaves boiled in water with honey and a little vinegar — the classic gargle 'for all pains of the mouth, throat, and gums.'",
-      "Culpeper: 'Sage is of excellent use to help the memory, warming and quickening the senses' — the juice drunk in warm water for hoarseness and cough.",
-      "Three sage leaves eaten fasting with a little salt, in the old regimen, to preserve health through damp months.",
-      "A strong cold tea of sage, drunk in the evening, checks night sweats — a use hospital wards kept into living memory."
+      "The great gargle: sage leaves simmered in water with honey and a splash of vinegar — for sore throats, quinsy, and angry gums; hospital wards used it within living memory.",
+      "Night-sweat tea: a strong infusion drunk cold in the evening checks night sweats and the flushes of mid-life — a use modern trials support.",
+      "Memory leaves: a light daily tea of sage to warm and quicken the senses; trials on memory have vindicated the tradition.",
+      "The old regimen: three sage leaves eaten fasting with a little salt, to preserve health through the damp months."
     ],
     history:
-      "'Cur moriatur homo cui Salvia crescit in horto?' asked the school of Salerno — why should he die, with sage in the garden? The Dutch traded three chests of tea to China for one of sage. Culpeper assigned it to Jupiter, the preserver, and to every good wife's physic. Latter-day trials on sage for memory, sore throat, and hot flushes have confirmed the old sovereign in three of her ancient offices.",
+      "'Cur moriatur homo cui Salvia crescit in horto?' asked the school of Salerno — why should he die, with sage in the garden? The Dutch traded three chests of tea to China for one of sage. The astrologers assigned it to Jupiter, the preserver, and to every good housewife's physic. Latter-day trials on sage for memory, sore throat, and hot flushes have confirmed the old sovereign in three of her ancient offices.",
     warnings: [
       "Contains thujone: avoid large doses, long courses, and the essential oil internally",
       "Avoid medicinal doses in pregnancy and while breastfeeding (it dries milk)",
@@ -149,13 +149,13 @@ export const HERBS_D: Herb[] = [
       "Hung at doors and windows at Midsummer against evil spirits"
     ],
     remedies: [
-      "Flowers steeped in olive oil in sunlight until the oil turns blood-red — the famous hypericum oil, anointed on bruises, burns, and along aching nerves.",
-      "Culpeper: the decoction in wine, drunk, 'healeth inward hurts or bruises,' and the seed in powder 'helpeth sciatica and the falling sickness.'",
-      "An ointment of the herb 'is singular good for old sores and ulcers,' closing the lips of green wounds.",
+      "The red oil: fresh flowers steeped in olive oil in sunlight until the oil turns blood-red — anointed along aching nerves, on bruises, burns, and old scars; still a herbalist's staple.",
+      "Wound salve: an ointment of the herb was long held singular for old sores and slow ulcers, closing the lips of fresh wounds.",
+      "The old inward course — flowering tops in wine for inward hurts and bruises — survives today as the standardised extract.",
       "Modern practice: standardised extract taken daily over weeks for persistent low mood — with a pharmacist's counsel, for it quarrels with many medicines."
     ],
     history:
-      "Fuga daemonum, the old books call it — 'flight of demons' — gathered on St John's Eve and hung against lightning and dark influence, its perforated leaves said to be pricked by the Devil's needle in spite. Culpeper set it under 'the celestial sign Leo, and the dominion of the Sun.' In our own day it became the most-studied herbal antidepressant in the world: the sun-herb, vindicated and disciplined at once.",
+      "Fuga daemonum, the old books call it — 'flight of demons' — gathered on St John's Eve and hung against lightning and dark influence, its perforated leaves said to be pricked by the Devil's needle in spite. The astrologers set it under the celestial sign Leo and the dominion of the Sun — the light-bringer for dark moods. In our own day it became the most-studied herbal antidepressant in the world: the sun-herb, vindicated and disciplined at once.",
     warnings: [
       "Interacts with MANY medicines — contraceptive pills, antidepressants, anticoagulants, transplant and HIV drugs — always consult a pharmacist",
       "Never combine with prescription antidepressants (risk of serotonin syndrome)",
@@ -191,13 +191,13 @@ export const HERBS_D: Herb[] = [
       "Given anciently against worms in children"
     ],
     remedies: [
-      "Culpeper: 'It is a noble strengthener of the lungs, as notable a one as grows; neither is there scarce a better remedy growing for that disease in children which they commonly call the chin-cough' (whooping cough).",
-      "An infusion of the tops with honey, taken by spoonfuls, loosens tough phlegm 'and purgeth the body of it.'",
-      "The herb boiled in water with honey and vinegar as a gargle for a putrid sore throat.",
-      "An ointment of thyme 'takes away hot swellings and warts, helps the sciatica and dullness of sight.'"
+      "Honey infusion: thyme tops steeped in hot water with honey, taken by spoonfuls to loosen tough phlegm — the old herbals ranked it the noblest lung-strengthener that grows, above all for children's whooping cough.",
+      "Antiseptic gargle: the herb simmered with honey and vinegar for putrid sore throats — thymol now does the same work in the mouthwash bottle.",
+      "Wind-settling tea: a plain cup of thyme tea after meals for a windy, griping belly.",
+      "The old thyme ointment — for hot swellings, warts, and sciatica — is a reminder of how broadly the little herb once served."
     ],
     history:
-      "Thymus is Greek for courage and spirit: Greek men were complimented as 'smelling of thyme,' and mediaeval ladies embroidered a sprig of thyme and a bee on the sleeves of their knights. A bank of wild thyme was the fairies' dancing floor. Culpeper set it under Venus and prized it for children's coughs; its oil thymol became one of the first proven antiseptics of the modern era — Lister's era owed the little herb a debt.",
+      "Thymus is Greek for courage and spirit: Greek men were complimented as 'smelling of thyme,' and mediaeval ladies embroidered a sprig of thyme and a bee on the sleeves of their knights. A bank of wild thyme was the fairies' dancing floor. The old herbals set it under Venus and trusted it above all with children's coughs; its oil thymol became one of the first proven antiseptics of the modern era — the surgeons of Lister's day owed the little herb a debt.",
     warnings: [
       "Culinary use is entirely safe; the neat essential oil must never be swallowed",
       "Concentrated preparations best avoided in pregnancy",
@@ -230,13 +230,13 @@ export const HERBS_D: Herb[] = [
       "Given for shell-shock and air-raid nerves within living memory"
     ],
     remedies: [
-      "The root, taken as a cold infusion (steeped overnight) or tincture at bedtime — the classic draught 'to procure sleep' for the racing-minded.",
-      "Culpeper: the root boiled with liquorice, raisins, and aniseed 'is singularly good for those that are short-winded, and for those that are troubled with the cough.'",
-      "The decoction drunk 'stayeth the pains of the head' and, applied, 'taketh away the pricking pains thereof.'",
-      "In both World Wars, tincture of valerian was dispensed for the nerves of the bombed and the sleepless — the old root steady under fire."
+      "The bedtime draught: the root as a cold overnight infusion or tincture, taken an hour before bed — the classic answer to a racing mind, and the form still sold in every European pharmacy.",
+      "Cough decoction: the old recipe simmered the root with liquorice, raisins, and aniseed for tight chests and stubborn coughs.",
+      "Headache root: warm decoctions were the traditional ease for tension headache, and the bruised root a poultice for its pricking pains.",
+      "Nerves under fire: in both World Wars, tincture of valerian was dispensed for the shaken and the sleepless — the old root steady under bombardment."
     ],
     history:
-      "Some say the Pied Piper of Hamelin baited his followers not with music alone but with valerian in his pockets — rats adore it as cats do. Anglo-Saxons called it all-heal; Culpeper gave the root to Mercury, governor of the nerves, noting it was 'of a warming faculty.' Its sedative use, once folk wisdom, now fills pharmacy shelves in every country of Europe.",
+      "Some say the Pied Piper of Hamelin baited his followers not with music alone but with valerian in his pockets — rats adore it as cats do. Anglo-Saxons called it all-heal; the astrologers gave the warming root to Mercury, governor of the nerves. Its sedative use, once folk wisdom, now fills pharmacy shelves in every country of Europe.",
     warnings: [
       "Do not combine with alcohol, sedatives, or sleeping tablets",
       "Causes paradoxical restlessness in a small minority",
@@ -271,13 +271,13 @@ export const HERBS_D: Herb[] = [
       "The great charm-herb: blessings, altars, and protection"
     ],
     remedies: [
-      "An infusion of the flowering tops, drunk warm, for 'those that are frantic' — the old wise-women's cure for frayed nerves and careworn heads.",
-      "Culpeper: 'used with honey, it healeth all wounds... and is very effectual in all diseases arising from obstructions of the liver and spleen.'",
-      "The bruised herb or strong decoction applied to the temples easeth 'the pains and ache of the head.'",
-      "The decoction as a mouth-water 'is excellent against sore mouths and the disease called the king's evil' (scrofulous swellings)."
+      "Exhaustion tea: an infusion of the flowering tops, drunk warm — the wise-women's cure for frayed nerves, careworn heads, and the depletion that follows long strain.",
+      "Honey wound-wash: the herb with honey was the traditional cleansing wash for cuts and slow sores, and a course for obstructions of liver and spleen.",
+      "Temple compress: the bruised herb or a strong, cooled decoction pressed to the temples for stubborn tension headache.",
+      "Mouth rinse: the decoction as a mouth-water for sore gums, ulcers, and swollen throats."
     ],
     history:
-      "Herba sacra of the Romans, swept across their altars; the druids gathered vervain at the rising of the Dog Star, with honey paid to the earth in exchange. Legend laid it at the foot of the Cross to staunch Christ's wounds — the 'herb of grace.' Culpeper, characteristically, cuts through: 'This is an herb of Venus, and excellent for the womb' — sacred or not, it must earn its keep in physic.",
+      "Herba sacra of the Romans, swept across their altars; the druids gathered vervain at the rising of the Dog Star, with honey paid to the earth in exchange. Legend laid it at the foot of the Cross to staunch sacred wounds — the 'herb of grace.' The astrologers, cutting through the incense, claimed it plainly for Venus and set it to work on the womb and the worn-out: sacred or not, every herb must earn its keep in physic.",
     warnings: [
       "Avoid during pregnancy — traditionally a womb-stirring herb (used only at birth under old midwives)",
       "May interact with blood-pressure medication and iron absorption",
@@ -310,13 +310,13 @@ export const HERBS_D: Herb[] = [
       "Its salicin gave the world aspirin in 1899"
     ],
     remedies: [
-      "The bark, simmered long in water and drunk, for fevers and the aching of rheumatism — Rev. Edward Stone's 1763 trial on fifty ague patients made it famous.",
-      "Culpeper: the leaves bruised with pepper and drunk in wine 'helpeth much the wind-cholic,' and the burnt ash of the bark mixed with vinegar 'taketh away warts and corns.'",
-      "The water gathered from the tree when it flowers, 'being carefully received,' was esteemed 'very good for redness and dimness of sight.'",
-      "The leaves or bark boiled in wine, the decoction used to bathe aching or sweating limbs, 'stayeth the heat of lust' — the monks' cooling draught."
+      "Fever bark: the bark simmered long in water and drunk for fevers and rheumatic aching — the Reverend Edward Stone's 1763 trial on fifty ague patients made the old folk cure famous.",
+      "Ache decoction: a slower, gentler cousin of aspirin for aching backs, hips, and heads — never stacked with the modern pill.",
+      "Cooling bath: leaves or bark boiled and the decoction used to bathe hot, aching, or sweating limbs — the monks also drank it, it was said, to cool the heat of lust.",
+      "The old wart cure — bark ashes in vinegar — and the flower-water for dim eyes are recorded curiosities of the riverbank pharmacy."
     ],
     history:
-      "Culpeper filed the willow under the Moon — the water-tree of water places — and the doctrine of signatures for once pointed true: where damp breeds ague, the cure grows over the water. From Hippocrates' willow-leaf tea to Stone's bark powder to Bayer's acetylsalicylic acid is one unbroken thread; no herb better tells the story of folk medicine becoming pharmacy.",
+      "The astrologers filed the willow under the Moon — the water-tree of water places — and the doctrine of signatures for once pointed true: where damp breeds ague, the cure grows over the water. From Hippocrates' willow-leaf tea to Stone's bark powder to the aspirin patented in 1899 runs one unbroken thread; no herb better tells the story of folk medicine becoming pharmacy.",
     warnings: [
       "All aspirin cautions apply: avoid with anticoagulants, stomach ulcers, and aspirin allergy",
       "Never give to children or teenagers with fevers (Reye's syndrome risk)",
@@ -346,17 +346,17 @@ export const HERBS_D: Herb[] = [
       "The great bitter: rouses appetite and a torpid digestion",
       "Time-honoured expeller of worms, as the name declares",
       "Strengthens the stomach against surfeits and rich living",
-      "Bruised herb for bruises, sprains, and the bites of vermin",
+      "Bruised herb for bruises, sprains, and the stings of insects",
       "Strewn among clothes and books against moth — and fleas"
     ],
     remedies: [
-      "A light infusion of the tops, taken in small wineglassfuls before meat, 'is a most excellent strengthener of a weak stomach and creates an appetite.'",
-      "The seed or tops, given in the old manner against worms in children — a use now left to gentler hands.",
-      "Culpeper, in his rollicking chapter: wormwood 'is good for a surfeit' and the remedy of drunkards — 'a man that drinks wine with wormwood shall not be drunk so soon.'",
-      "The bruised herb applied 'taketh away black and blue marks' of bruises and easeth the stings of wasps."
+      "The aperitif bitter: a weak infusion of the tops taken in small glassfuls before meals — the classic strengthener of a weak stomach and rouser of appetite, living on in every bottle of vermouth.",
+      "The surfeit cure: wormwood was the old remedy for those who had eaten and drunk too well — wine infused with the herb was said to keep a drinker sober longer.",
+      "Bruise herb: the fresh tops bruised and applied take down black-and-blue marks and ease wasp stings.",
+      "The worm cures that named the plant — seed and tops given to children — are recorded for history; gentler medicines have long replaced them."
     ],
     history:
-      "Culpeper's chapter on wormwood is the maddest and merriest in his Herbal — written, he hints, half in jest and full of Mars: 'It is a herb of Mars... Wormwood delights in martial places, for about forges and iron works you may gather a cart-load of it.' The star called Wormwood embitters the waters in Revelation; absinthe, the green fairy, made it infamous; the vermouth glass — Wermut — carries its name and a ghost of its bitterness still.",
+      "The wormwood chapter in the old herbals is the maddest and merriest of them all — a herb of Mars, its author winks, for wormwood delights in martial places: about forges and ironworks you may gather it by the cart-load. The star called Wormwood embitters the waters in Revelation; absinthe, the green fairy, made the plant infamous; the vermouth glass — Wermut — carries its name and a ghost of its bitterness still.",
     warnings: [
       "Contains thujone, a convulsant: never use the essential oil, strong doses, or long courses",
       "Strictly avoided in pregnancy, breastfeeding, and epilepsy",
@@ -388,17 +388,17 @@ export const HERBS_D: Herb[] = [
       "Stops nosebleeds — or, country fashion, starts them to ease the head",
       "Hot yarrow tea to sweat out colds, fevers, and influenza",
       "Stays too-abundant courses and bleeding piles",
-      "Ointments for old ulcers, fistulas, and inflamed veins",
+      "Ointments for old ulcers and inflamed veins",
       "Divining herb — of love in England, of the I Ching's fifty stalks in China"
     ],
     remedies: [
-      "The fresh leaf bruised and bound into a bleeding wound — the nosewort, soldier's woundwort, and carpenter's herb of every age of edged tools.",
-      "Culpeper: 'An ointment of them cures wounds, and is most fit for such as have inflammations'; the decoction in white wine stays 'the running of the reins' and immoderate courses.",
-      "Yarrow, elderflower, and peppermint in equal parts, drunk scalding at bedtime — the classic sweating tea at the first shiver of a cold.",
-      "The leaf chewed easeth toothache; put into the nose it stayeth — or provoketh — bleeding as the case requires, saith the old wisdom."
+      "The field styptic: a fresh leaf bruised and pressed into a bleeding cut — the soldier's woundwort and carpenter's herb of every age of edged tools, and still sound first aid on the trail.",
+      "The cold-breaking tea: yarrow, elderflower, and peppermint in equal parts, drunk scalding at bedtime at the first shiver of a cold — the classic sweating brew.",
+      "Wound ointment: yarrow salves were long held among the best for inflamed wounds and stubborn ulcers; a wine decoction served for inward astringency.",
+      "Nose and tooth: a leaf rolled and placed in the nostril stays a nosebleed — or provokes one to relieve a congested head, as the old wisdom had it; the chewed leaf eases toothache."
     ],
     history:
-      "In the Iliad's shadow stands the herb: Achilles, taught by Chiron the centaur, dressed his Myrmidons' wounds with it, and Achillea it remains. Anglo-Saxon leeches, mediaeval barber-surgeons, and Civil War medics on two continents all packed wounds with yarrow. Culpeper claims it for Venus — the lady who binds up what Mars has torn. Fifty yarrow stalks cast the hexagrams of the I Ching to this day: the wound-herb that also tells fortunes.",
+      "In the Iliad's shadow stands the herb: Achilles, taught by Chiron the centaur, dressed his Myrmidons' wounds with it, and Achillea it remains. Anglo-Saxon leeches, mediaeval barber-surgeons, and Civil War medics on two continents all packed wounds with yarrow. The astrologers, curiously, gave the soldier's herb to Venus — the lady who binds up what Mars has torn. Fifty yarrow stalks cast the hexagrams of the I Ching to this day: the wound-herb that also tells fortunes.",
     warnings: [
       "Avoid in pregnancy — a womb-stirring herb",
       "Allergy possible in the daisy-sensitive; can cause photosensitivity in some",
