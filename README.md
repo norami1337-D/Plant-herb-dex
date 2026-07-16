@@ -1,50 +1,43 @@
-# 🌿 Herbal Dex
+# 🪄 Wizard Planner
 
-A collectible, illustrated encyclopedia of medicinal herbs — a "Pokédex" for
-the classic materia medica of traditional Western herbalism, retold in modern
-language. Built as a mobile-first installable web app (PWA) with a
-Japanese-RPG-inspired visual style: rich gradients, glowing planet emblems,
-drifting spore particles, and hand-drawn SVG botanical art.
+**A gentle grimoire for your day** — a mobile-first daily planner and scheduler built
+specifically for brains with ADHD, wrapped in an elegant, original wizarding aesthetic:
+midnight-library palettes, parchment cards, floating candles, and potion-inspired accents.
+
+No franchise assets, characters, or names — just the atmosphere of candlelight and old magic.
+
+## Why it works for ADHD
+
+- **One thing at a time.** The home screen surfaces a single **Next Task** and your top-3
+  **Today's Priorities**. Everything else stays out of sight until you want it.
+- **Zero-friction capture.** The wand button opens the **Brain Dump** (a pensieve) from
+  anywhere — type a thought, hit enter, move on. Promote thoughts to real tasks later.
+- **Gentle, escalating reminders.** Timed tasks nudge you at −15 min, at start, then softly
+  afterwards ("Even five minutes counts") — encouragement, never shame.
+- **Rewards, not guilt.** Completing anything earns XP toward wizard levels
+  (Apprentice → Archmage), unlocking spells, potions and enchanted items, plus achievements
+  and a daily streak flame.
+- **Big touch targets, minimal clutter, reduced-motion support, screen-reader labels.**
 
 ## Features
 
-- **40 fully detailed herb entries**, each with a botanical description,
-  traditional uses, remedies & preparations interpreted for the modern
-  reader, historical notes, modern warnings & contraindications, and
-  related herbs.
-- **Planetary "type system"** — the astrological herbalists of the
-  seventeenth century assigned every herb a ruling planet (Sun, Moon,
-  Mercury, Venus, Mars, Jupiter, Saturn). Each planet has its own palette,
-  glyph, and glow; filter the dex by planet like elemental types.
-- **Fast search** by herb name, Latin name, ailment ("headache"), or
-  medicinal property ("calming").
-- **Alphabetical browsing** via the A–Z rail.
-- **Discovery mechanic** — herbs start as silhouetted "???" entries and are
-  revealed when you open them; a collection meter tracks progress (n / 40).
-- **Favorites** — press herbs into your own herbal; persisted locally.
-- **Hand-crafted SVG illustration for every herb**, composed from a shared
-  library of botanical primitives (leaves, fronds, umbels, spikes, bells).
-- **Poisonous plants** (Foxglove, Henbane) carry prominent danger banners —
-  their historical entries are recorded for study, never for use.
-- **PWA** — installable to the home screen, works offline (all data and art
-  ship in the bundle; no backend, no external requests).
+- 📜 **Today** — greeting, streak, Next Task widget, Today's Priorities widget, progress ring, day scroll
+- 📅 **Plan** — week strip, time-block schedule, drag-and-drop ordering of anytime tasks,
+  recurring tasks (daily / weekdays / weekly), `.ics` calendar export
+- ⚗️ **Focus** — Pomodoro "brews" with configurable lengths and rest, animated cauldron ring
+- 🌙 **Rituals** — habit tracker with 7-day grid and per-habit streaks
+- 📖 **Grimoire** — wizard level & XP bar, enchanted collection of unlockables, achievements,
+  stats, and settings (reminders, rest length)
+- 💭 **Brain Dump** — global quick-capture inbox, reachable from every screen
+
+All data is stored locally on-device (`localStorage`). Installable as a PWA.
 
 ## Tech
 
-React 18 · TypeScript · Vite · framer-motion · react-router · vite-plugin-pwa —
-fonts bundled via Fontsource (Cormorant Garamond + M PLUS Rounded 1c).
+React 18 + TypeScript + Vite · framer-motion · react-router · vite-plugin-pwa
 
-## Develop
-
-```sh
+```bash
 npm install
-npm run dev       # local dev server
-npm run build     # typecheck + production build (dist/)
-npm run preview   # serve the production build
+npm run dev      # local development
+npm run build    # type-check + production build
 ```
-
-## Disclaimer
-
-Content is a modern interpretation of historical herbal lore, provided for
-education and delight. It is not medical advice; several historical remedies
-are noted precisely because they are now known to be unsafe.

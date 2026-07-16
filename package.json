@@ -1,8 +1,8 @@
 {
-  "name": "herbal-dex",
+  "name": "wizard-planner",
   "private": true,
   "version": "1.0.0",
-  "description": "A collectible illustrated encyclopedia of medicinal herbs and traditional Western materia medica",
+  "description": "An ADHD-friendly mobile-first daily planner with a gentle wizarding aesthetic — time blocks, focus brews, rituals, and a magical progression system",
   "type": "module",
   "scripts": {
     "dev": "vite",

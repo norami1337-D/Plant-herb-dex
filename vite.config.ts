@@ -9,12 +9,12 @@ export default defineConfig({
       registerType: "autoUpdate",
       includeAssets: ["icons/icon.svg"],
       manifest: {
-        name: "Herbal Dex — The Illustrated Materia Medica",
-        short_name: "Herbal Dex",
+        name: "Wizard Planner — A Gentle Grimoire for Your Day",
+        short_name: "Wizard Planner",
         description:
-          "A collectible illustrated encyclopedia of medicinal herbs, retold from the classic materia medica of traditional Western herbalism.",
-        theme_color: "#141428",
-        background_color: "#0d0d1f",
+          "An ADHD-friendly daily planner with a gentle wizarding soul — time blocks, focus brews, rituals, and a magical progression system.",
+        theme_color: "#0b0918",
+        background_color: "#0b0918",
         display: "standalone",
         orientation: "portrait",
         start_url: "/",
